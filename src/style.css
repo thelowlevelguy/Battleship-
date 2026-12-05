@@ -1,0 +1,103 @@
+*{
+ padding: 0;
+ margin: 0;
+ font-family: roboto, "sans-serif";   
+ box-sizing: border-box;
+}
+
+#content{
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+}
+
+#header{
+    display: flex;
+}
+
+#logo{
+    font-size:32px;
+    font-weight: 700;
+}
+
+#turn-board{
+    display: flex;
+    margin: auto;
+    align-items:start;
+    font-size: 22px;
+    font-weight: 600;
+    background-color: #dfecf3;
+    padding: 10px; 
+    border-radius: 5px;
+    margin-bottom: 40px;
+}
+
+#board-view{
+    display: flex;
+    justify-content: space-between;
+}
+
+#ship-selection{
+    display: flex;
+    flex-direction: column;
+    margin: 15px 0;
+}
+
+.ship{
+    display: flex;
+    align-items: center;
+    padding: 8px;
+    margin: 1px 0;
+    border: 2px solid #c2e5f7;
+    background-color: #fafafa;
+    border-radius: 5px;
+}
+
+.ship-name{
+    width: 140px;
+    flex-shrink: 0;
+}
+
+.ship-boxs{
+    display: flex;
+    justify-content: flex-end;
+}
+
+#ship-action {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ship-action {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid #c2e5f7;
+    background-color: #fafafa;
+    margin: 5px;   
+    padding: 8px;
+}
+
+.game-state {
+    display: flex;
+    gap: 8px;
+    margin: 8px 5px;
+}
+
+.game-state div {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f5f12c;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.ship,
+.ship-action,
+.game-state {
+    width: 280px;
+}
