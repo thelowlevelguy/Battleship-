@@ -4,7 +4,6 @@ export class Gameboard {
     constructor(){
         this.board = this.#initBoard();
         this.ships = [];
-        //this.missedAttacks = [];
     }
 
     #initBoard(){
@@ -18,9 +17,53 @@ export class Gameboard {
     }
     
     //Display the board
-    displayBoard(){
+    displayBoard(board) {
+        board.replaceChildren();
 
+        // Column header row (A-J)
+        const colsDiv = document.createElement("div");
+        colsDiv.className = "col-letter-block";
+        const cols = "ABCDEFGHIJ";
+
+        for (let i = 0; i < cols.length; i++) {
+            const col = document.createElement("div");
+            col.textContent = cols.charAt(i);
+            col.className = "col-letter";
+            colsDiv.appendChild(col);
+        }
+        board.appendChild(colsDiv);
+
+        // Rows with row number + 10 cells
+        for (let i = 0; i < this.board.length; i++) {
+            const rowDiv = document.createElement("div");
+            rowDiv.className = "board-row";
+
+            const rowNumDiv = document.createElement("div");
+            rowNumDiv.textContent = i;
+            rowNumDiv.className = "row-number";
+            rowDiv.appendChild(rowNumDiv);
+
+            for (let j = 0; j < this.board[i].length; j++) {
+                const cellDiv = document.createElement("div");
+                cellDiv.className = "board-cell";
+                cellDiv.dataset.row = i;
+                cellDiv.dataset.col = j;
+
+                const cellValue = this.board[i][j];
+                if (cellValue === "miss") {
+                    cellDiv.classList.add("cell-miss");
+                } else if (cellValue && typeof cellValue === "object") {
+                    cellDiv.classList.add("cell-ship");
+                    if (cellValue.sunk ?? cellValue.isSunk?.()) {
+                        cellDiv.classList.add("cell-sunk");
+                    }
+                }
+                rowDiv.appendChild(cellDiv);
+            }
+            board.appendChild(rowDiv);
+        }
     }
+
 
     //place ships
     placeShip(cx, cy, length, vertAlign){

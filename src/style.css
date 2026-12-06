@@ -8,7 +8,9 @@
 #content{
     display: flex;
     flex-direction: column;
-    padding: 40px;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px 0;
 }
 
 #header{
@@ -27,6 +29,7 @@
     font-size: 22px;
     font-weight: 600;
     background-color: #dfecf3;
+    width: 30%;
     padding: 10px; 
     border-radius: 5px;
     margin-bottom: 40px;
@@ -34,7 +37,12 @@
 
 #board-view{
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
+    gap: 48px;
+}
+
+#board-action{
+    margin-top: 40px;
 }
 
 #ship-selection{
@@ -51,6 +59,7 @@
     border: 2px solid #c2e5f7;
     background-color: #fafafa;
     border-radius: 5px;
+    height: 45px;
 }
 
 .ship-name{
@@ -61,6 +70,18 @@
 .ship-boxs{
     display: flex;
     justify-content: flex-end;
+}
+
+.ship-seg {
+    width: 24px;
+    height: 24px;
+    background-color: #284858;
+    border: 1px solid #c2e5f7;
+    border-radius: 3px;
+}
+
+.ship-seg.is-hit {
+    background-color: #f5f12c;
 }
 
 #ship-action {
@@ -80,6 +101,13 @@
     padding: 8px;
 }
 
+.ship-place{
+    display: flex;
+    justify-content: center;
+    background-color: #aadbf8;
+    padding: 8px;
+}
+
 .game-state {
     display: flex;
     gap: 8px;
@@ -91,13 +119,75 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #f5f12c;
+    background-color: #2ca5f5;
+    color: #fff;
     padding: 8px;
     border-radius: 5px;
 }
 
 .ship,
 .ship-action,
-.game-state {
+.game-state ,
+.ship-place{
     width: 280px;
+}
+
+.ship:hover,
+.ship-action:hover{
+    cursor: pointer;
+    border: 2px solid #df8e58;
+    background-color: #f1ebc5;
+}
+
+.ship-place:hover{
+    background-color: #2ba7ee;
+    cursor: pointer;
+}
+
+.col-letter-block{
+    display: flex;
+
+}
+
+.col-letter-block::before {
+    content: "";
+    margin-right: 20px; 
+    flex-shrink: 0;
+}
+
+.col-letter{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px;
+    height: 45px;
+}
+
+.board-row{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.board-cell{
+    width: 45px;
+    height: 45px;
+    border : 1px solid #dfecf3;
+}
+
+.row-number{
+   margin-right: 20px;
+}
+
+#player1-board,
+#player2-board{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cell-ship{
+    background-color: #284858;
 }

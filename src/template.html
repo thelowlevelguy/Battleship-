@@ -10,33 +10,59 @@
         <div id="header">
             <div id="logo">Battleship</div>
             <div id="turn-board">
-                <div>Places your fleet</div>
+                <div>Places your fleet.</div>
             </div>
         </div>
         <div id="board-view">
-            <div id="real-board"></div>
+            <div id="real-board">
+                <h3>Your grid</h3>
+                <div id="row-nump1"></div>
+                <div id="player1-board"></div>
+            </div>
             <div id="board-action">
                 <div>Your fleet</div>
                 <div id="ship-selection">
                     <div class="ship">
                         <div class="ship-name">Carrier (5)</div>
-                        <div class="ship-boxs">🟦🟦🟦🟦🟦</div>
+                        <div class="ship-boxs">
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                        </div>
                     </div>
                     <div class="ship">
                         <div class="ship-name">Battleship (4)</div>
-                        <div class="ship-boxs">🟦🟦🟦🟦</div>
+                        <div class="ship-boxs">
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                        </div>
                     </div>
                     <div class="ship">
                         <div class="ship-name">Cruiser (3)</div>
-                        <div class="ship-boxs">🟦🟦🟦</div>
+                        <div class="ship-boxs">
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                        </div>
                     </div>
                     <div class="ship">
                         <div class="ship-name">Submarine (3)</div>
-                        <div class="ship-boxs">🟦🟦🟦</div>
+                        <div class="ship-boxs">
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                        </div>
                     </div>
                     <div class="ship">
                         <div class="ship-name">Destroyer (2)</div>
-                        <div class="ship-boxs">🟦🟦</div>
+                        <div class="ship-boxs">
+                            <div class="ship-seg"></div>
+                            <div class="ship-seg"></div>
+                        </div>
                     </div>
                 </div>
                 <div id="ship-action">
@@ -48,13 +74,20 @@
                         <div class="icon"></div>
                         <div class="action">Radomize fleet</div>
                     </div>
+                     <div class="ship-place">
+                        <div class="action">Ready</div>
+                    </div>
                     <div class="game-state">
                         <div class="">Cancel</div>
                         <div class="">Reset</div>
                     </div>
                 </div>
             </div>
-            <div id="computer-board"></div>
+            <div id="opponent-board">
+                <h3>Opponent grid</h3>
+                <div id="row-nump2"></div>
+                <div id="player2-board"></div>
+            </div>
         </div>
     </div>
 </body>

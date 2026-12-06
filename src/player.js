@@ -1,5 +1,4 @@
 import { Gameboard } from "./gameboard.js";
-import "./style.css"
 
 export class Player {
     constructor(player1="real", player2="computer", ){
